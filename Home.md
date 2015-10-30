@@ -1,1 +1,2 @@
-Welcome to the watsdit wiki!
+![picture_fed_1280.png](https://raw.githubusercontent.com/CMDA/FED1/gh-pages/Opdrachten/html/img/responsive_images/picture_fed_1280.png)
+
